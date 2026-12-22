@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="Projekt_Luksik_T4_PRG/Projekt_Luksik_T4_PRG.csproj" />
+  <Project Path="Projekt_Luksik_T4_PRG.UnitTests/Projekt_Luksik_T4_PRG.UnitTests.csproj" />
+  <Project Path="Projekt_Luksik_T4_PRG.IntegrationTests/Projekt_Luksik_T4_PRG.IntegrationTests.csproj" />
+  <Project Path="Projekt_Luksik_T4_PRG.SeleniumTests/Projekt_Luksik_T4_PRG.SeleniumTests.csproj" />
 </Solution>

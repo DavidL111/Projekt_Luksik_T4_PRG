@@ -42,7 +42,7 @@ Jen část testů:
 | `dotnet test --filter SeleniumTests` | 10 testů webu v prohlížeči |
 | `dotnet test --filter Scenario` | 3 komplexní scénáře |
 
-Testy jsou v souboru `Projekt_Luksik_T4_PRG/Tests.cs`. Mají vlastní databázi v paměti, takže nemění data v aplikaci.
+Každý druh testů má vlastní projekt a v něm soubor `Tests.cs`. Testy nemění data v aplikaci, integrační a Selenium testy mají vlastní databázi v paměti.
 
 Prohlížeč při Selenium testech není vidět. Zobrazí se po nastavení proměnné v PowerShellu:
 
