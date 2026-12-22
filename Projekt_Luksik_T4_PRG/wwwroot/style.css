@@ -1,0 +1,90 @@
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: lightgray;
+  padding: 10px;
+}
+
+.brand {
+  font-size: 24px;
+  margin-right: 20px;
+}
+
+nav {
+  display: inline;
+}
+
+main {
+  padding: 10px;
+}
+
+nav button.active {
+  font-weight: bold;
+}
+
+input {
+  margin-bottom: 5px;
+}
+
+form label {
+  display: block;
+}
+
+form button {
+  margin-bottom: 15px;
+}
+
+#order-form button,
+#login-form button,
+#register-form button,
+#product-form button {
+  display: block;
+}
+
+#message {
+  color: green;
+}
+
+#message.error {
+  color: red;
+}
+
+.product-card {
+  display: inline-block;
+  width: 260px;
+  margin: 5px;
+  padding: 10px;
+  border: 1px solid gray;
+}
+
+.product-card h2 {
+  font-size: 18px;
+  margin-top: 0;
+}
+
+.price {
+  font-weight: bold;
+}
+
+table {
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+th, td {
+  border: 1px solid gray;
+  padding: 5px;
+}
+
+.order {
+  border: 1px solid gray;
+  padding: 10px;
+  margin-bottom: 10px;
+}

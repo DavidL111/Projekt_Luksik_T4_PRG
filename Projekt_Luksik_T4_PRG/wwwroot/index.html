@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong class="brand">Shop</strong>
+    <nav>
+      <button id="nav-shop" data-view="shop">Produkty</button>
+      <button id="nav-cart" data-view="cart">Košík (<span id="cart-count">0</span>)</button>
+      <button id="nav-orders" data-view="orders" hidden>Objednávky</button>
+      <button id="nav-admin" data-view="admin" hidden>Správa</button>
+      <button id="nav-login" data-view="login">Přihlásit se</button>
+      <span id="user-name" hidden></span>
+      <button id="logout" hidden>Odhlásit se</button>
+    </nav>
+  </header>
+
+  <main>
+    <p id="message" role="status" hidden></p>
+
+    <section id="shop">
+      <h1>Produkty</h1>
+      <form id="search-form" class="row">
+        <input id="search" type="search" placeholder="Hledat produkt" aria-label="Hledat produkt">
+        <button id="search-button">Hledat</button>
+      </form>
+      <p id="no-products" hidden>Nic jsme nenašli.</p>
+      <div id="products"></div>
+    </section>
+
+    <section id="cart" hidden>
+      <h1>Košík</h1>
+      <p id="cart-empty">Košík je prázdný.</p>
+      <div id="cart-content">
+        <table>
+          <thead><tr><th>Produkt</th><th>Cena</th><th>Počet</th><th></th></tr></thead>
+          <tbody id="cart-items"></tbody>
+        </table>
+        <form id="coupon-form" class="row">
+          <input id="coupon" placeholder="Slevový kód" aria-label="Slevový kód">
+          <button id="apply-coupon">Použít kód</button>
+        </form>
+        <dl>
+          <dt>Mezisoučet</dt><dd id="subtotal"></dd>
+          <dt>Sleva</dt><dd id="discount"></dd>
+          <dt>Doprava</dt><dd id="shipping"></dd>
+          <dt>Celkem</dt><dd id="total"></dd>
+        </dl>
+        <form id="order-form">
+          <label for="address">Doručovací adresa</label>
+          <input id="address" autocomplete="street-address" required>
+          <button id="place-order" class="primary">Objednat</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="confirmation" hidden>
+      <h1>Děkujeme za objednávku</h1>
+      <p>Číslo objednávky: <strong id="confirmation-number"></strong></p>
+      <p>Celkem: <strong id="confirmation-total"></strong></p>
+    </section>
+
+    <section id="orders" hidden>
+      <h1>Moje objednávky</h1>
+      <p id="no-orders" hidden>Zatím nemáte žádnou objednávku.</p>
+      <div id="order-list"></div>
+    </section>
+
+    <section id="login" hidden>
+      <div class="columns">
+        <form id="login-form">
+          <h1>Přihlášení</h1>
+          <label for="login-name">Uživatelské jméno</label>
+          <input id="login-name" autocomplete="username" required>
+          <label for="login-password">Heslo</label>
+          <input id="login-password" type="password" autocomplete="current-password" required>
+          <button id="login-button" class="primary">Přihlásit se</button>
+        </form>
+        <form id="register-form">
+          <h1>Registrace</h1>
+          <label for="register-name">Uživatelské jméno</label>
+          <input id="register-name" autocomplete="username" required>
+          <label for="register-password">Heslo (alespoň 8 znaků)</label>
+          <input id="register-password" type="password" autocomplete="new-password" required>
+          <button id="register-button">Vytvořit účet</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="admin" hidden>
+      <h1>Správa produktů</h1>
+      <form id="product-form">
+        <label for="product-name">Název</label>
+        <input id="product-name" required>
+        <label for="product-description">Popis</label>
+        <input id="product-description">
+        <label for="product-price">Cena v Kč</label>
+        <input id="product-price" type="number" min="0.01" step="0.01" required>
+        <label for="product-stock">Počet kusů skladem</label>
+        <input id="product-stock" type="number" min="0" step="1" required>
+        <button id="save-product" class="primary">Uložit produkt</button>
+      </form>
+      <table>
+        <thead><tr><th>Název</th><th>Cena</th><th>Skladem</th><th></th></tr></thead>
+        <tbody id="admin-products"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

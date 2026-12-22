@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Projekt_Luksik_T4_PRG": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:59437;http://localhost:59438"
+    }
+  }
+}
